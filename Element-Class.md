@@ -3,7 +3,7 @@
 <b>Drag(Rectangle element)</b><br><br>
 This method in particular is useful for left-click+hold to move rectangles around. These rectangles are basically seen as hitboxes for UIs that use something like Utils.DrawInvBG (for whatever the API method is). Bare in mind to get this to work without UI drawing lagging behind usually means putting it into a hook that has the positions, like the Vector2, updated ``now`` rather than ``later``.
 <br><br>
-<b>Resize(this Rectangle element)<br><br>
+<b>Resize(this Rectangle element)</b><br><br>
 This is am extension of the Rectangle struct. To be honest I don't remember much about this. It does not draw resize UI mouse graphics, but it could be made to. So you'd have to somehow make it obvious to the end-user that the UI element can be resized. I think this works, but to be honest I never really used this practically in any mod.
 <br><br>
 <b>RelativeMouse</b><br><br>
