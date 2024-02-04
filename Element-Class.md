@@ -1,0 +1,3 @@
+<h3>Methods</h3>
+<b>Drag(Rectangle element)</b><br>
+> This method in particular is useful for left-click+hold to move rectangles around. These rectangles are basically seen as hitboxes for UIs that use something like Utils.DrawInvBG (for whatever the API method is). Bare in mind to get this to work without UI drawing lagging behind usually means putting it into a hook that has the positions, like the Vector2, updated ``now`` rather than ``later``. 
