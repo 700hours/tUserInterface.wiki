@@ -10,4 +10,6 @@ This is am extension of the Rectangle struct. To be honest I don't remember much
 Here we see the usage of clicking something or having some object with a hitbox struck, and you'd like to see a relative point to weird it was hit or clicked. These methods will basically do that, and some return a Point struct with the relative position. ``Drag`` itself uses this.
 <br>
 <h3>Helper class</h3>
+<hr>
+<br>
 This class in particular has some PInvoke in it primarily for getting Left and Right clicks when the Vanilla Terraria game does not provide. Rare, but it was helpful in some cases. This can even make a Click occur.
